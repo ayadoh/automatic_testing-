@@ -1,0 +1,114 @@
+[
+  {
+    "action": "Get All Customers",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Add Customer",
+    "inputs": "name, email, phone, address",
+    "dataTypes": "string, string, string, string",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Get All Transactions",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Record Expense",
+    "inputs": "amount, category, date, description",
+    "dataTypes": "number, string, string, string",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Get All Employees",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 200
+  },
+  {
+    "action": "Add New Employee",
+    "inputs": "firstName, lastName, department, position, salary",
+    "dataTypes": "string, string, string, string, number",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Get All Inventory Items",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 404
+  },
+  {
+    "action": "Add New Inventory Item",
+    "inputs": "itemName, quantity, price",
+    "dataTypes": "string, number, number",
+    "output": "object",
+    "status": 404
+  },
+  {
+    "action": "Get Production Orders",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 404
+  },
+  {
+    "action": "Start Production Order",
+    "inputs": "productId, quantity, startDate, status",
+    "dataTypes": "string, number, string, string",
+    "output": "object",
+    "status": 404
+  },
+  {
+    "action": "Get All Purchase Orders",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Create Purchase Order",
+    "inputs": "supplierId, totalAmount, status",
+    "dataTypes": "string, number, string",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Get All Sales Items",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 404
+  },
+  {
+    "action": "Create Sales Order",
+    "inputs": "customerName, amount, status",
+    "dataTypes": "string, number, string",
+    "output": "object",
+    "status": 404
+  },
+  {
+    "action": "Get All Suppliers",
+    "inputs": "none",
+    "dataTypes": "none",
+    "output": "object",
+    "status": 401
+  },
+  {
+    "action": "Register Supplier",
+    "inputs": "name, contactPerson, email",
+    "dataTypes": "string, string, string",
+    "output": "object",
+    "status": 401
+  }
+]

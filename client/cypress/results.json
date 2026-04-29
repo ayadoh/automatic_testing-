@@ -1,0 +1,272 @@
+[
+  {
+    "action": "Submit Login Form",
+    "inputs": "admin@erp.com, password123",
+    "result": "Logged In & Redirected to /app",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/employees",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/attendance-report",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/recruitment/applicants",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/hr/recruitment/applicants/new",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/sales/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/sales/orders",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/sales/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/sales/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/crm/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/crm/customers",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/crm/complaints",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/crm/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/crm/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/products",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/raw-materials",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/finished-products",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/others",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/inventory/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/manufacturing/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/manufacturing/orders",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/manufacturing/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/manufacturing/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/finance/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/finance/transactions",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/finance/expenses",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/finance/bank",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/finance/bank-accounts",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/finance/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/purchasing/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/purchasing/orders",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/purchasing/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/purchasing/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/admin/activity-log",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/admin/archive",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/scm/dashboard",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/scm/suppliers",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/scm/attendance",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  },
+  {
+    "action": "Module Render",
+    "inputs": "Navigated to /app/scm/reports",
+    "result": "Component loaded independently",
+    "status": "PASS"
+  }
+]
